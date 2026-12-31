@@ -1,6 +1,6 @@
 {
   "name": "postonce-youtube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "YouTube MCP server and skills: upload, publish and schedule YouTube videos and Shorts with titles, descriptions and privacy settings through YouTube's official API, via PostOnce.",
   "author": {
     "name": "PostOnce",
