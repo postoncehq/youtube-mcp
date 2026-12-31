@@ -43,4 +43,4 @@ Return:
 2. Three title options (use `youtube-title-generator` rules) and a thumbnail idea that pairs with the best one.
 3. Offer a description with chapters from the final timestamps (`youtube-description-generator`).
 
-Once the video is recorded and exported (one file, up to 768 MB), offer to upload and publish or schedule it with the `postonce` skill, setting `platform_options.title`, `description` and `privacy`. Confirm the channel, privacy and time before calling `create_post`.
+Once the video is recorded and exported (one file, up to 4 GB), offer to upload and publish or schedule it with the `postonce` skill, setting `platform_options.title`, `description` and `privacy`. Confirm the channel, privacy and time before calling `create_post`.

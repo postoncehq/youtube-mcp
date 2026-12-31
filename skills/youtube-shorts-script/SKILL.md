@@ -18,7 +18,7 @@ Get or infer: the one idea, who it's for, the format (talking head, screen recor
 
 - Shorts are vertical (9:16, 1080×1920 works) and up to 3 minutes. Most land best well under a minute; only go longer when the content earns it.
 - PostOnce treats portrait videos as Shorts; YouTube classifies the final format from the video itself. `#shorts` is optional.
-- One video per post, up to 768 MB, MP4, MOV or WebM.
+- One video per post, up to 4 GB, MP4, MOV or WebM.
 
 ## Structure
 

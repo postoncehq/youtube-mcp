@@ -38,7 +38,7 @@ Get or infer: the channel's goal (search traffic, subscribers, leads, sales), th
 ## Scheduling through PostOnce
 
 1. On approval, save slots without a finished video as drafts with `create_draft` (the title on the first line, then the description), so nothing is lost.
-2. When a video file is ready (one file, up to 768 MB; MP4, MOV or WebM through `create_upload_url`), upload it and call `create_post` with `publish_at` for that slot, the video in `media`, and `platform_options` `title`, `description`, `privacy` and, if relevant, `categoryId` and `ai_generated`.
+2. When a video file is ready (one file, up to 4 GB; MP4, MOV or WebM through `create_upload_url`), upload it and call `create_post` with `publish_at` for that slot, the video in `media`, and `platform_options` `title`, `description`, `privacy` and, if relevant, `categoryId` and `ai_generated`.
 3. Call `get_post` to confirm each one is scheduled, and report the list back.
 
 PostOnce uploads the video at the scheduled time; it doesn't use YouTube's own scheduled-publish setting. Scheduled posts can be changed with `update_post` or cancelled with `cancel_post` before they run. Custom thumbnails are uploaded in YouTube Studio after the video is live.
